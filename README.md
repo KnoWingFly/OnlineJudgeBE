@@ -5,6 +5,9 @@
 [![Django Rest Framework](https://img.shields.io/badge/django_rest_framework-3.12.0-blue.svg?style=flat-square)](http://www.django-rest-framework.org/)
 [![Build Status](https://travis-ci.org/QingdaoU/OnlineJudge.svg?branch=master)](https://travis-ci.org/QingdaoU/OnlineJudge)
 
+> **Note / Attribution:**  
+> This repository is a customized fork/adaptation based on [QingdaoU/OnlineJudge](https://github.com/QingdaoU/OnlineJudge) (licensed under the MIT License). All original core architecture belongs to the Qingdao University OnlineJudge team. This version includes custom modifications (anti-cheat features, security adjustments, and deployment configurations) tailored for Code Clash.
+
 > #### An onlinejudge system based on Python and Vue. [Demo](https://qduoj.com)
 
 [中文文档](README-CN.md)
